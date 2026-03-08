@@ -1,0 +1,18 @@
+# Env and secrets
+backend/.env
+infra/*.pem
+
+# Dependencies and build
+.venv/
+node_modules/
+.next/
+
+# DB and logs
+*.db
+backend.log
+frontend.log
+
+# OS and IDE
+.DS_Store
+*.swp
+.idea/
