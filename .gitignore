@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Env and secrets
+.env
+.env.*
+!.env.example
+
+# Build / output
+.next/
+out/
+dist/
+*.db
+*.sqlite3
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+*.log
+
+# Frontend
+frontend/.next/
